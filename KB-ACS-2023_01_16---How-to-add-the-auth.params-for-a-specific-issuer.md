@@ -1,5 +1,5 @@
 This is a the Knowledge Base Article for our ACS tickets.
-It includes guidelines and procedures on how to facilitate request in ACS admin and other support request.
+It includes guidelines and procedures on how to facilitate request in ACS admin and other support request in our ACS.
 
 **Reference RT:** https://rt.modirum.com/Ticket/Display.html?id=253640
 
