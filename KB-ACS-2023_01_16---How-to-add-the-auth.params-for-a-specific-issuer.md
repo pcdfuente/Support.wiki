@@ -17,9 +17,9 @@ Step 3: Add the necessary values, and make sure to add it on the correct auth.me
 
 Step 4: auth.param can either be: Issuer-wide or Card Range specific in this process. Please make sure you choose Any if you want to make it Issuer-wide; meaning, all Card Ranges are affected. 
 
-ACS ID is always 0.
-Parameter is the auth.param
-Value is the value for the auth.param to work
+`ACS ID is always 0`
+`Parameter is the auth.param`
+`Value is the value for the auth.param to work`
 
 ![image](https://user-images.githubusercontent.com/73020336/212651477-9c8a0015-af56-4207-a448-329bd59f2990.png)
 
