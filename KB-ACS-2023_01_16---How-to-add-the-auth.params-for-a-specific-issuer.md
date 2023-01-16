@@ -7,7 +7,7 @@ It includes guidelines and procedures on how to facilitate request in ACS admin 
 
 Here is how you add the auth.params for a specific issuer, the faster way.
 
-Step 1: Go to the Issuer profile, scroll down til you go to ACS Authentication Parameters. 
+Step 1: Go to the Issuer profile, scroll down until you go to ACS Authentication Parameters. 
 
 Step 2: Click Add New ACS Auth Parameter
 
@@ -15,7 +15,7 @@ Step 2: Click Add New ACS Auth Parameter
 
 Step 3: Add the necessary values, and make sure to add it on the correct auth.method; in this case, it is 228. 
 
-Step 4: auth.param can either be: Issuer-wide or Card Range specific in this process. make sure you choose Any if you want to make it Issuer-wide; meaning, all Card Ranges are affected. 
+Step 4: auth.param can either be: Issuer-wide or Card Range specific in this process. Please make sure you choose Any if you want to make it Issuer-wide; meaning, all Card Ranges are affected. 
 
 ACS ID is always 0.
 Parameter is the auth.param
